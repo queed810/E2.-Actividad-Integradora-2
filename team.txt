@@ -1,0 +1,9 @@
+Edgardo Medina Miranda - A01614376
+- Implementación MST
+- Implementación TSP
+- Main e integración
+
+Jaime Esteban Ochoa - A01643234
+- Implementación Max Flow
+- Implementación Voronoi
+- Testing y documentación
